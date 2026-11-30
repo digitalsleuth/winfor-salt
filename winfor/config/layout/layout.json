@@ -2954,6 +2954,17 @@
         "Enabled": true,
         "ExtraTiles": []
       },
+      "Denoted": {
+        "CbName": "standalones_denoted",
+        "CbContent": "Denoted",
+        "DAID": "PLACEHOLDER_PATH\\denoted\\denoted.exe",
+        "AUMID": false,
+        "DALP": false,
+        "StartMenu": true,
+        "Checked": true,
+        "Enabled": true,
+        "ExtraTiles": []
+      },
       "Hibernation Recon": {
         "CbName": "standalones_hibernation_recon",
         "CbContent": "Hibernation Recon",
@@ -2969,6 +2980,17 @@
         "CbName": "standalones_hindsight",
         "CbContent": "Hindsight",
         "DAID": "PLACEHOLDER_PATH\\hindsight\\hindsight_gui.exe",
+        "AUMID": false,
+        "DALP": false,
+        "StartMenu": true,
+        "Checked": true,
+        "Enabled": true,
+        "ExtraTiles": []
+      },
+      "jEx": {
+        "CbName": "standalones_jex",
+        "CbContent": "jEx",
+        "DAID": "PLACEHOLDER_PATH\\jex\\jex.exe",
         "AUMID": false,
         "DALP": false,
         "StartMenu": true,
