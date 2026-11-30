@@ -4,10 +4,10 @@
 # Category: Windows Analysis
 # Author: WithSecureLabs / Countercept
 # License: GNU General Public License v3.0 (https://github.com/WithSecureLabs/chainsaw/blob/master/LICENCE)
-# Version: 2.18.0
+# Version: 2.18.1
 # Notes:
 
-{% set version = '2.18.0' %}
+{% set version = '2.18.1' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('chainsaw') %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}
