@@ -4,10 +4,10 @@
 # Category: Logs
 # Author: Yamato Security
 # License: GNU General Public License v3.0 (https://github.com/Yamato-Security/hayabusa/blob/main/LICENSE.txt)
-# Version: 4.5.0
+# Version: 4.5.1
 # Notes:
 
-{% set version = '4.5.0' %}
+{% set version = '4.5.1' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('hayabusa') %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}
