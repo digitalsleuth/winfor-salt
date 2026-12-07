@@ -4,10 +4,10 @@
 # Category: Installers
 # Author: Scott Willeke (activescott)
 # License: MIT License (https://github.com/activescott/lessmsi/blob/master/LICENSE)
-# Version: 2.12.9
+# Version: 2.12.10
 # Notes: 
 
-{% set version = '2.12.9' %}
+{% set version = '2.12.10' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('lessmsi') %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}
