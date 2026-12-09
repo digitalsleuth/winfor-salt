@@ -4,11 +4,11 @@
 # Category: Mobile Analysis
 # Author: Christian Peter (prosch88)
 # License: GNU General Public License 3 (https://github.com/prosch88/UFADE/blob/main/LICENSE)
-# Version: 1.0.5
+# Version: 1.0.6
 # Notes:
 
 # renovate: datasource=github-releases depName=prosch88/UFADE
-{% set version = '1.0.5' %}
+{% set version = '1.0.6' %}
 {% set inpath = salt['pillar.get']('inpath', 'C:\standalone') %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}
 {% set PROGRAMDATA = salt['environ.get']('PROGRAMDATA') %}
