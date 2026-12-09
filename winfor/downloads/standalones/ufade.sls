@@ -4,10 +4,10 @@
 # Category: Mobile Analysis
 # Author: Christian Peter (prosch88)
 # License: GNU General Public License 3 (https://github.com/prosch88/UFADE/blob/main/LICENSE)
-# Version: 1.0.5
+# Version: 1.0.6
 # Notes: 
 
-{% set version = '1.0.5' %}
+{% set version = '1.0.6' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('ufade') %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}
