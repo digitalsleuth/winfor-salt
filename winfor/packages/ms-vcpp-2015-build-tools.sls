@@ -4,10 +4,10 @@
 # Category: Requirements
 # Author: Microsoft
 # License: 
-# Version: 15.9.37827.7
+# Version: 15.9.38010.15
 # Notes: 
 
-{% set version = '15.9.37827.7' %}
+{% set version = '15.9.38010.15' %}
 
 include:
   - winfor.repos

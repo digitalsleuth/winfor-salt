@@ -12,9 +12,6 @@
 {% set files = [
                 ('NetScanner', '02fbf13ffcc8bfd3b3ef907b265cc4d2338309e99039f1384f2c6cd370995c66'),
                 ('TMX', 'b417589c11103c0dcdef9f38a9f7142dc760ca084714eead23b951422663f767'),
-                ('IHB', '94d513e5507e871b7d87246676f1072a92386e0b352ef7e02473a5812fd292db'),
-                ('EHB', '6ECC87D4A0061CEDC13CCC398EB66009C39C5E36931737BB1841A373DE22C363'),
-                ('WFA', '57ACAE30EA14576E06822703C6211C8F0C675286C989EE0CDAFEC23578E7A9C6'),
                 ('WRR', 'bc0785fbf3184a5f1c83d791bb759363d58d47fe249e77e54ef41e5fc7cb6aa9'),
                 ('SSView', 'e9d05067745a4f114b22dc798c7fa99017302b39bc8798853ed1bfd4c44d27ab'),
                 ('HEXEdit', 'CFE264A121C560D69E2BB95512BE407F374164F2F79D0DDC4CEB7A8D0A09C788'),
@@ -29,7 +26,7 @@
 mitec-download-sqlitequery:
   file.managed:
     - name: C:\salt\tempdownload\SQLiteQ.zip
-    - source: https://mitec.cz/wp/files/SQLiteQ.zip
+    - source: https://mitec.cz/files/SQLiteQ.zip
     - source_hash: sha256=7F979A622DE9E97B9682DC09A5156A1BD872139A9DD56BA60616FB824E77AB16
     - makedirs: True
 
@@ -58,7 +55,7 @@ mitec-download-{{ file }}:
   {% if file in old_url_files %}
     - source: https://www.mitec.cz/Downloads/{{ file }}.zip
   {% else %}
-    - source: https://mitec.cz/wp/files/{{ file }}.zip
+    - source: https://mitec.cz/files/{{ file }}.zip
   {% endif %}
     - source_hash: sha256={{ hash }}
     - makedirs: true

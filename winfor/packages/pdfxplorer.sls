@@ -4,10 +4,10 @@
 # Category: Documents / Editors
 # Author: PDF4DEV
 # License: Proprietary (https://pdfxplorer.dev/licensing.html)
-# Version: 5.1.0
+# Version: 6.0.1
 # Notes: 
 
-{% set version = '5.1.0' %}
+{% set version = '6.0.1' %}
 {% set PROGRAMDATA = salt["environ.get"]("PROGRAMDATA") %}
 {% set PROGRAMFILESX86 = salt['environ.get']('PROGRAMFILES(x86)') %}
 

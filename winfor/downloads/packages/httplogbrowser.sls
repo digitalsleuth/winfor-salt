@@ -4,11 +4,11 @@
 # Category: Logs
 # Author: FinalAnalytics
 # License: EULA (https://www.finalanalytics.com/downloads/HttpLogBrowser-EULA.pdf)
-# Version: 4.6.3.0
+# Version: 4.6.4.0
 # Notes: 
 
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}
-{% set version = '4.6.3.0' %}
+{% set version = '4.6.4.0' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('httplogbrowser') %}
 

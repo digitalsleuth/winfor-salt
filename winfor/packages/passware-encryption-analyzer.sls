@@ -4,10 +4,10 @@
 # Category: Raw Parsers / Decoders
 # Author: Passware - Dmitry Sumin
 # License: EULA - https://www.passware.com/files/Passware-EULA.pdf
-# Version: 2026.4.0.5435
+# Version: 2027.1.0.5532
 # Notes: 
 
-{% set version = '2026.4.0.5435' %}
+{% set version = '2027.1.0.5532' %}
 {% set pkg = 'passware-encryption-analyzer' %}
 {% set saltpath = salt['pillar.get']('saltpath', 'C:\Program Files\Salt Project\Salt\salt-call.exe') %}
 {% macro passware_version_check(pkg_name, expected_version) %}

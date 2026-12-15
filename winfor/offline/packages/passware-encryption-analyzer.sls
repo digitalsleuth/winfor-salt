@@ -4,10 +4,10 @@
 # Category: Raw Parsers / Decoders
 # Author: Passware - Dmitry Sumin
 # License: EULA - https://www.passware.com/files/Passware-EULA.pdf
-# Version: 2026.4.0.5435
+# Version: 2027.1.0.5532
 # Notes:
 
-{% set version = '2026.4.0.5435' %}
+{% set version = '2027.1.0.5532' %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}
 {% set pkg = 'passware-encryption-analyzer-'~ version ~'.msi' %}
 {% set exists = salt['file.file_exists'](downloads + '\\passware-encryption-analyzer\\' + pkg) %}

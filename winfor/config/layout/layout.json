@@ -81,17 +81,6 @@
         "Enabled": true,
         "ExtraTiles": []
       },
-      "Magnet Acquire": {
-        "CbName": "packages_magnet_acquire",
-        "CbContent": "Magnet Acquire",
-        "DAID": "{7C5A40EF-A0FB-4BFC-874A-C0F2E0B9FA8E}\\Magnet ACQUIRE\\Acquire.exe",
-        "AUMID": false,
-        "DALP": false,
-        "StartMenu": true,
-        "Checked": true,
-        "Enabled": true,
-        "ExtraTiles": []
-      },
       "Magnet AXIOM": {
         "CbName": "installers_magnet_axiom",
         "CbContent": "Magnet AXIOM",

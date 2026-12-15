@@ -4,7 +4,7 @@
 # Category: Logs
 # Author: FinalAnalytics
 # License: EULA (https://www.finalanalytics.com/downloads/HttpLogBrowser-EULA.pdf)
-# Version: 4.6.3.0
+# Version: 4.6.4.0
 # Notes: 
 
 include:

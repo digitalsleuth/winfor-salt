@@ -15,6 +15,6 @@
 git-download-only:
   file.managed:
     - name: '{{ downloads }}\git\git-{{ version }}.exe'
-    - source: https://github.com/git-for-windows/git/releases/download/v{{ version }}.windows.4/Git-{{ version }}-64-bit.exe
+    - source: https://github.com/git-for-windows/git/releases/download/v{{ version }}.windows.4/Git-{{ version }}.4-64-bit.exe
     - source_hash: sha256={{ hash }}
     - makedirs: True

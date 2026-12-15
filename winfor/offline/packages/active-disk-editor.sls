@@ -4,10 +4,10 @@
 # Category: Acquisition and Analysis
 # Author: LSoft Technologies
 # License: https://www.lsoft.net/terms/
-# Version: 26.1.3
+# Version: 27.0.0
 # Notes: 
 
-{% set version = '26.1.3' %}
+{% set version = '27.0.0' %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}
 {% set pkg = 'active-disk-editor-'~ version ~'.exe' %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}

@@ -4,10 +4,10 @@
 # Category: Acquisition and Analysis
 # Author: GetData Forensics
 # License: Free
-# Version: 2.2.1.306
+# Version: 2.2.1.367
 # Notes: 
 
-{% set version = '2.2.1.306' %}
+{% set version = '2.2.1.367' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('fex-imager') %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}

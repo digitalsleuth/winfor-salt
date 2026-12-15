@@ -4,10 +4,10 @@
 # Category: Acquisition and Analysis
 # Author: GetData Forensics
 # License: Free
-# Version: 2.2.1.306
+# Version: 2.2.1.367
 # Notes: 
 
-{% set version = '2.2.1.306' %}
+{% set version = '2.2.1.367' %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}
 {% set pkg = 'fex-imager-'~ version ~'.exe' %}
 {% set exists = salt['file.file_exists'](downloads + '\\fex-imager\\' + pkg) %}

@@ -4,10 +4,10 @@
 # Category: Documents / Editors
 # Author: PDF4DEV
 # License: Proprietary (https://pdfxplorer.dev/licensing.html)
-# Version: 5.1.0
+# Version: 6.0.1
 # Notes: 
 
-{% set version = '5.1.0' %}
+{% set version = '6.0.1' %}
 {% from 'winfor/_macros/hashes.jinja' import get_hash %}
 {% set hash = get_hash('pdfxplorer') %}
 {% set downloads = salt['pillar.get']('downloads', 'C:\winfor-downloads') %}

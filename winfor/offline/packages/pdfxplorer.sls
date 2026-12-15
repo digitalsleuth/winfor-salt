@@ -4,10 +4,10 @@
 # Category: Documents / Editors
 # Author: PDF4DEV
 # License: Proprietary (https://pdfxplorer.dev/licensing.html)
-# Version: 5.1.0
+# Version: 6.0.1
 # Notes: 
 
-{% set version = '5.1.0' %}
+{% set version = '6.0.1' %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}
 {% set pkg = 'pdfxplorer-'~ version ~'.msi' %}
 {% set exists = salt['file.file_exists'](downloads + '\\pdfxplorer\\' + pkg) %}
