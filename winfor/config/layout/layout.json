@@ -3174,6 +3174,17 @@
         "Enabled": true,
         "ExtraTiles": []
       },
+      "TeamSleuth": {
+        "CbName": "standalones_teamsleuth",
+        "CbContent": "TeamSleuth",
+        "DAID": "PLACEHOLDER_PATH\\teamsleuth\\teamsleuth.exe",
+        "AUMID": false,
+        "DALP": false,
+        "StartMenu": true,
+        "Checked": true,
+        "Enabled": true,
+        "ExtraTiles": []
+      },
       "The Sleuth Kit": {
         "CbName": "standalones_sleuthkit",
         "CbContent": "The Sleuth Kit",
