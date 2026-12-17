@@ -4,11 +4,11 @@
 # Category: Installers
 # Author: Scott Willeke (activescott)
 # License: MIT License (https://github.com/activescott/lessmsi/blob/master/LICENSE)
-# Version: 2.12.9
+# Version: 2.12.10
 # Notes: 
 
 # renovate: datasource=github-releases depName=activescott/lessmsi
-{% set version = '2.12.9' %}
+{% set version = '2.12.10' %}
 {% set inpath = salt['pillar.get']('inpath', 'C:\standalone') %}
 {% set downloads = salt['pillar.get']('offline', 'C:\winfor-downloads') %}
 {% set PROGRAMDATA = salt['environ.get']('PROGRAMDATA') %}
